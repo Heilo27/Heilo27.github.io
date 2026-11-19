@@ -146,7 +146,7 @@ export const apps: App[] = [
       { q: 'What does the student app do?', a: 'Right Rudder Student ($4.99, sold separately) lets your students see their progress, upcoming lessons and endorsements, synced from your instructor app.' },
     ],
     docs: [{ label: 'Privacy policy', href: '/rightrudder/privacy' }, { label: 'Right Rudder Student on the App Store', href: 'https://apps.apple.com/us/app/right-rudder-student/id6753929067' }],
-    support: 'heiloprojects@icloud.com',
+    support: 'RightRudderApp@icloud.com',
   },
 
   // ───────────────────────────────── Green Arc (own site; listed in the index only)
