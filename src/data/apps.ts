@@ -380,7 +380,7 @@ export const apps: App[] = [
     slug: 'dsmvideo',
     name: 'DSM Video',
     category: 'Your Synology video library on iPhone, iPad and Apple TV',
-    line: 'Your NAS, beautifully.',
+    line: 'Your videos, your way.',
     pitch:
       'Synology dropped Video Station. DSM Video replaces it: a fast, native player for iPhone, iPad and Apple TV, powered by a small server package on your NAS. Your library stays on your hardware, in your home.',
     description:
